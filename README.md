@@ -55,7 +55,6 @@ There were tools like LeetHub, but they were bloated or unreliable with LeetCode
 git clone https://github.com/yourusername/GitItDone.git
 cd GitItDone
 ```
----
 
 ### 2. Set your GitHub token
 Open injected.js and set your GitHub personal access token and target repo:
@@ -66,8 +65,6 @@ const repo = "yourusername/your-dsa-repo-name";
 Token should have repo scope
 We recommend using a fine-grained token with commit access only
 
----
-
 ### 3. Load the extension in Chrome
 - Visit chrome://extensions
 - Enable Developer mode
@@ -77,7 +74,7 @@ We recommend using a fine-grained token with commit access only
 
 ---
 
-### 4. Usage
+### Usage
 - Go to any LeetCode problem
 - Write or paste your solution in the code editor
 - Open the GitItDone popup
@@ -86,6 +83,6 @@ We recommend using a fine-grained token with commit access only
 
 ---
 
-### 4.Logo
+### Logo
 Logo designed using GitHub's cat outline + fire-enhanced </> symbol.
 Represents a coder pushing hot solutions to their GitHub vault. 🔥🐱‍💻
