@@ -54,3 +54,38 @@ There were tools like LeetHub, but they were bloated or unreliable with LeetCode
 ```bash
 git clone https://github.com/yourusername/GitItDone.git
 cd GitItDone
+```
+---
+
+### 2. Set your GitHub token
+Open injected.js and set your GitHub personal access token and target repo:
+```bash
+const token = "ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
+const repo = "yourusername/your-dsa-repo-name";
+```
+Token should have repo scope
+We recommend using a fine-grained token with commit access only
+
+---
+
+### 3. Load the extension in Chrome
+- Visit chrome://extensions
+- Enable Developer mode
+- Click Load unpacked
+- Select your GitItDone folder
+- You're ready to push! 🎯
+
+---
+
+### 4. Usage
+- Go to any LeetCode problem
+- Write or paste your solution in the code editor
+- Open the GitItDone popup
+- Click 🔥 Push to GitHub
+- Done. You’ll see a popup: "Eat. Code. Push. Repeat."
+
+---
+
+### 4.Logo
+Logo designed using GitHub's cat outline + fire-enhanced </> symbol.
+Represents a coder pushing hot solutions to their GitHub vault. 🔥🐱‍💻
