@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "GitItDone",
+  "version": "1.0",
+  "description": "Push LeetCode solutions to your GitHub repo",
+  "permissions": ["scripting", "activeTab", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/problems/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["injected.js"],
+      "matches": ["https://leetcode.com/*"]
+    }
+  ]
+}
