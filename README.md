@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon.png" alt="GitItDone Logo" width="100" />
+  <img src="icon.png" alt="GitItDone Logo" width="300" />
 </p>
 
 
