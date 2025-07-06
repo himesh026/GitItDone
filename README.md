@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="icon.png" alt="GitItDone Logo" width="100" />
+</p>
+
+
 # 🔥 GitItDone — Push LeetCode Code to GitHub Instantly
 
 **GitItDone** is a lightweight Chrome extension that lets you **instantly push your LeetCode problem solutions to GitHub** in one click, with automatic language detection and filename formatting.
