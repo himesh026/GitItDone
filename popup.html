@@ -1,13 +1,25 @@
 <!DOCTYPE html>
 <html>
   <head>
+    <meta charset="utf-8" />
     <style>
       body {
         font-family: monospace;
         background-color: #121212;
         color: white;
-        width: 220px;
+        width: 260px;
         padding: 12px;
+      }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        margin-bottom: 8px;
+        padding: 8px;
+        background: #1e1e1e;
+        color: white;
+        border: 1px solid #333;
+        border-radius: 6px;
+        font-family: monospace;
       }
       button {
         width: 100%;
@@ -24,10 +36,23 @@
       button:hover {
         background: linear-gradient(90deg, #ff4b2b, #ff416c);
       }
+      button:disabled {
+        opacity: 0.6;
+        cursor: default;
+      }
+      #status {
+        margin-top: 10px;
+        font-size: 12px;
+        min-height: 16px;
+        word-break: break-word;
+      }
     </style>
   </head>
   <body>
+    <input id="repo" placeholder="username/repo" />
+    <input id="token" type="password" placeholder="GitHub token (repo scope)" />
     <button id="push">&#128293; Push to GitHub</button>
+    <div id="status"></div>
     <script src="popup.js"></script>
   </body>
 </html>
